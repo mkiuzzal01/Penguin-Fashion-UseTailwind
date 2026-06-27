@@ -10,7 +10,7 @@
     <title>Penguin Fashion | Winter Jacket Store</title>
 </head>
 <body>
-    <header class="bg-[#FFFBF0] max-w-[1440px] mx-auto">
+    <header id="home" class="bg-[#FFFBF0] max-w-[1440px] mx-auto">
         <!-- This is Navigation Bar -->
         <nav aria-label="Main navigation" class="pt-8 px-6 lg:px-14 flex flex-col md:flex-row justify-between items-center gap-4">
             <div class="text-2xl font-bold mx-14 Montserrat"><span class="text-lime-600">Penguin</span> Fashion</div>
@@ -45,8 +45,8 @@
     </header>
     <main class="max-w-[1440px] mx-auto pt-12 px-11">
         <!-- Woman-Jacket -->
-        <section>
-            <h3 class="text-5xl uppercase Bebas">Woman Jacket</h3>
+        <section id="women-jackets">
+            <h2 class="text-5xl uppercase Bebas mb-6 text-[#363958]">Woman Jacket</h2>
             <div class="Woman-card-container grid gap-7 grid-cols-1 md:grid-cols-2  lg:grid-cols-3 Roboto">
 
                 <div class="card space-x-3 drop-shadow-lg">
@@ -96,8 +96,8 @@
             </div>
         </section>
         <!-- Man-Jacket -->
-        <section class="mt-24">
-            <h3 class="text-5xl uppercase Bebas">Man Jacket</h3>
+        <section id="men-jackets" class="mt-20">
+            <h2 class="text-5xl uppercase Bebas mb-6 text-[#363958]">Man Jacket</h2>
             <div class="Woman-card-container grid gap-7 grid-cols-1 md:grid-cols-2  lg:grid-cols-3 Roboto">
 
                 <div class="card space-x-3 drop-shadow-lg">
@@ -147,7 +147,7 @@
             </div>
         </section>
         <!-- Buyer-Feedback -->
-        <section class="mt-24 flex flex-col-reverse md:flex-col lg:flex-row justify-between items-center">
+        <section id="features" class="mt-20 flex flex-col-reverse md:flex-col lg:flex-row justify-between items-center">
             <div class="Feedback-content mt-3 Roboto grid gap-4">
                <div class="card drop-shadow-xl p-5 bg-white rounded-md">
                 <img src="" alt="">
@@ -173,7 +173,7 @@
             </div>
         </section>
     </main>
-    <footer class="bg-gray-700 max-w-[1440px] mx-auto text-center p-10">
+    <footer id="contact" class="mt-20 bg-gray-800 max-w-[1440px] mx-auto text-center p-10">
         <!-- this is footer part -->
         <div class="link text-white font-bold space-x-3">
             <a href="">About</a>
