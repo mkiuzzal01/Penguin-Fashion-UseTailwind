@@ -168,5 +168,17 @@
         <hr class="w-1/2 mx-auto border-gray-600 mb-4">
         <small class="text-gray-300">&copy; 2026 Penguin Fashion. All Rights Reserved.</small>
     </footer>
+<script>
+  (function () {
+    let count = 0;
+    const badge = document.getElementById("cart-badge");
+    document.querySelectorAll(".card button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        count += 1;
+        if (badge) badge.textContent = "Cart: " + count;
+      });
+    });
+  })();
+</script>
 </body>
 </html>
