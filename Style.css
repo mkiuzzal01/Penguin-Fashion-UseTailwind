@@ -14,3 +14,10 @@ font-family: 'Bebas Neue', sans-serif;
 html {
   scroll-behavior: smooth;
 }
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+}
