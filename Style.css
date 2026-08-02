@@ -21,3 +21,10 @@ body {
   color: #1f2937;
   -webkit-font-smoothing: antialiased;
 }
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+}
