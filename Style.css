@@ -38,3 +38,9 @@ button:focus-visible {
 .card-price {
   letter-spacing: -0.02em;
 }
+
+@media print {
+  nav, button {
+    display: none;
+  }
+}
