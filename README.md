@@ -10,3 +10,7 @@ Responsive winter apparel storefront built with **HTML5**, **Tailwind CSS**, cus
 ## Fixes & Refinements
 - Fixed `max-w-[1440px]` wrapper sizing and extra grid closing divs
 - Replaced placeholder titles and empty `<img>` elements with realistic product catalog copy and FontAwesome icons
+
+## Project Files & Run Locally
+- `index.html`, `Style.css`, `tailwind.config.js`, `Images/`
+- Open `index.html` directly in any browser.
